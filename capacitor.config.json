@@ -1,0 +1,6 @@
+{
+  "appId": "com.packmate5.app",
+  "appName": "PackMate5",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
